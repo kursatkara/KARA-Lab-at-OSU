@@ -224,6 +224,12 @@
   .pmeta dd { margin: 0; min-width: 0; color: var(--ink); }
   @media (max-width: 820px) { .proj, .proj:nth-child(even) { grid-template-columns: 1fr; } .proj:nth-child(even) .pfig { order: 0; border-left: 0; } .pfig { border-right: 0; border-bottom: 1px solid var(--line); } }
 
+  .others { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px; }
+  .others li { display: flex; flex-direction: column; gap: 8px; scroll-margin-top: 80px; min-width: 0; }
+  .others h4 { font: 600 1.15rem/1.25 var(--serif); margin: 0; }
+  .others p { margin: 0; }
+  .others .papers { font-size: .92rem; }
+  @media (max-width: 820px) { .others { grid-template-columns: 1fr; } }
   .grants { list-style: none; margin: 0; padding: 0; display: grid; row-gap: 12px; }
   .grants li { display: grid; grid-template-columns: 110px 1fr auto; gap: 20px; align-items: baseline; }
   .grants .who { font: 600 .88rem var(--sans); color: var(--muted); }
@@ -377,7 +383,7 @@
       <li>Associate Fellow, American Institute of Aeronautics and Astronautics (AIAA)</li>
       <li class="inst">Oklahoma State University, Stillwater, Oklahoma</li>
     </ul>
-    <p class="thesis">We study the unsteady flows that flight vehicles generate and fly through: the wake of a blunt reentry capsule oscillating in pitch at supersonic speeds, the turbulent airwake over a ship's flight deck, the turbulent urban atmospheric boundary layer, and the receptivity and growth of instability waves that lead to laminar–turbulent transition in hypersonic boundary layers. We compute these flows with direct numerical simulation (DNS) and large-eddy simulation (LES), then train reduced-order models and machine-learning surrogates on the simulation data that run fast enough for design, uncertainty quantification, and real-time flow estimation. We also study active control of flow separation with sweeping jet actuators and quantum algorithms for computational fluid dynamics.</p>
+    <p class="thesis">We study the unsteady flows that flight vehicles generate and fly through, from reentry-capsule dynamic stability and ship airwakes to urban atmospheric turbulence and hypersonic boundary-layer transition. We compute these flows with DNS and LES, then build reduced-order and machine-learning models that run fast enough for design, uncertainty quantification, and real-time flow estimation.</p>
     <div class="links">
       <a class="primary" href="assets/Kursat_Kara_CV.pdf?v=20261203f">CV (PDF)</a>
       <a href="https://scholar.google.com/citations?user=RXSWKeMAAAAJ">Google Scholar</a>
@@ -474,10 +480,11 @@
 <section id="research" aria-labelledby="research-h">
   <div class="wrap">
     <h2 id="research-h">Research</h2>
-    <p class="lede">Each funded project below lists its sponsor, award, team, and papers.</p>
+    <p class="lede">Current funded projects, each with its sponsor, award, team, and papers, followed by the lab’s other projects.</p>
 
 
-    <!-- One panel per funded project, newest first. Copy one <article class="proj"> block to add a project.
+    <!-- One panel per CURRENT funded project, newest first. Copy one <article class="proj"> block to add a project.
+         When a project's funding ends, move it to the "Other projects" list (.others) below the panels, keeping its id.
          Main image: an illustration, assets/research/sketch-<name>.jpg (1200×900), rendered from tools/scenes/.
          Optional "From the paper" inset (.pinset): a real paper figure on a white 800×600 canvas, with credit. -->
     <ul class="pindex" aria-label="Projects">
@@ -535,61 +542,35 @@
           </dl>
         </div>
       </article>
-      <article class="proj" id="project-nsf">
-        <figure class="pfig"><img src="assets/research/sketch-urban-winds.jpg?v=20261027" alt="Illustration: an LES domain over a city block with turbulent eddies shed behind each building, a reduced-order model panel, and a fixed-wing drone flying a wind-aware path" loading="lazy" width="1200" height="900"></figure>
-        <div class="pbody">
-          <p class="pline"><span>NSF National Robotics Initiative</span><span>PI, 2020–2025</span></p>
-          <h3>Wind-aware navigation for drones in urban airspace</h3>
-          <p class="award"><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1925147">NRI: INT: Safe Wind-Aware Navigation for Collaborative Autonomous Aircraft in Low Altitude Airspace</a> (1925147, with an REU supplement)</p>
-          <p>Small drones in cities fly through turbulent wind fields that mesoscale weather models do not resolve. The lab simulated the urban atmospheric boundary layer with LES, compressed it into POD–LSTM and convolutional-autoencoder reduced-order models, and coupled those winds to drone and AAM flight dynamics to support wind-aware navigation.</p>
-          <figure class="pinset"><a href="assets/research/urban-les.jpg?v=20261027" aria-label="Open the paper figure at full size"><img src="assets/research/urban-les.jpg?v=20261027" alt="Large-eddy simulation of wind over a city block: translucent iso-volumes of velocity magnitude, 0 to 8 meters per second, wrap the buildings for a 135-degree inflow" loading="lazy" width="800" height="600"></a><figcaption><b>From the paper.</b> LES of the urban wind field: instantaneous iso-volumes of velocity magnitude for a 135° inflow. Fig. 9(d), Krawczyk, Vuppala, Paul &amp; Kara, <a href="https://doi.org/10.3390/drones9050362"><i>Drones</i> 2025</a>, CC BY 3.0.</figcaption></figure>
-          <dl class="pmeta">
-            <dt>Team</dt><dd>Alumnus Rohit Vuppala (Ph.D. 2024); undergraduates Tyler Landua, Zack Osborne, Gavin Sockey, Serge Amangoua, and Romain Bailey. Collaborators: He Bai, Jamey Jacob, Rushikesh Kamalapurkar, Samuel Vance, Ryan Paul.</dd>
-            <dt>Papers</dt><dd><a href="https://doi.org/10.1063/5.0098835">Vuppala &amp; Kara, <i>AIP Adv.</i> 2022</a>, <a href="https://doi.org/10.1038/s41598-023-50719-8">Vuppala et al., <i>Sci. Rep.</i> 2024</a>, <a href="https://doi.org/10.3390/drones9050362">Krawczyk et al., <i>Drones</i> 9(5) 2025</a>, <a href="https://doi.org/10.3390/drones9110802">Krawczyk et al., <i>Drones</i> 9(11) 2025</a></dd>
-          </dl>
-        </div>
-      </article>
-      <article class="proj" id="project-quantum">
-        <figure class="pfig"><img src="assets/research/sketch-quantum-cfd.jpg?v=20261027" alt="Illustration: a quantum computer with its qubit chip, a display of a quantum circuit and a 1D Burgers’ shock, and an arrow of increasing complexity toward a 3D aircraft model with tip vortices and a turbulent wake" loading="lazy" width="1200" height="900"></figure>
-        <div class="pbody">
-          <p class="pline"><span>IBM Quantum</span><span>PI, 2025</span></p>
-          <h3>Quantum computing for fluid dynamics</h3>
-          <p class="award">Exploring Quantum Computing Paradigms for Fluid Dynamics ($70,000 in IBM Quantum credits)</p>
-          <p>Quantum algorithms may speed up the solution of the partial differential equations behind CFD. The lab developed a quantum PDE solver for the viscous Burgers’ equation and a Chebyshev-point formulation that improves its efficiency, and now builds hybrid classical–quantum lattice Boltzmann methods that target IBM quantum hardware.</p>
-          <figure class="pinset"><a href="assets/research/qcfd.jpg?v=20261027" aria-label="Open the paper figure at full size"><img src="assets/research/qcfd.jpg?v=20261027" alt="Four snapshots of a Burgers’ equation shock: quantum (Q-CFD) and classical (C-CFD) solutions overlap" loading="lazy" width="800" height="600"></a><figcaption><b>From the paper.</b> Shock propagation in the viscous Burgers’ equation: quantum algorithm (Q-CFD) versus classical CFD (C-CFD). Oz et al., <a href="https://doi.org/10.1007/s11128-021-03391-8"><i>QIP</i> 2022</a>.</figcaption></figure>
-          <dl class="pmeta">
-            <dt>Team</dt><dd>Shafi Al-Salman Romeo (Ph.D.); alumnus Furkan Oz. Outreach: <a href="#outreach">Qiskit Fall Fest</a>.</dd>
-            <dt>Papers</dt><dd><a href="https://doi.org/10.1007/s11128-021-03391-8">Oz et al., <i>Quantum Inf. Process.</i> 2022</a>, <a href="https://doi.org/10.1038/s41598-023-34966-3">Oz, San &amp; Kara, <i>Sci. Rep.</i> 2023</a></dd>
-          </dl>
-        </div>
-      </article>
-      <article class="proj" id="project-hypersonic">
-        <figure class="pfig"><img src="assets/research/sketch-hypersonic.jpg?v=20261027" alt="Illustration: two blunt cones in a Mach 6 free stream with acoustic disturbances. Without control, instability waves grow and the boundary layer transitions from laminar to turbulent flow, heating the aft surface. With a cooling strip and an acoustic metasurface, the waves are damped and the boundary layer stays laminar with low heat flux" loading="lazy" width="1200" height="900"></figure>
-        <div class="pbody">
-          <p class="pline"><span>NASA Oklahoma EPSCoR</span><span>PI, 2019, 2022–2023</span></p>
-          <h3>Hypersonic boundary-layer transition</h3>
-          <p class="award">Direct Numerical Simulation of Broadband Acoustic Metasurfaces to Stabilize Acoustic Modes in Hypersonic Boundary Layer (Research Initiation Grant); Hypersonic Boundary-Layer Receptivity to Solid Particulates</p>
-          <p>Where the boundary layer turns turbulent sets the heating and drag on a hypersonic vehicle. DNS of Mach 6 flow over a blunt cone tracks how free-stream acoustic disturbances enter the boundary layer as first- and second-mode (Mack-mode) waves. Left alone, the waves grow, the flow transitions, and the surface heat flux rises; a localized cooling strip and an acoustic metasurface stabilize the waves and delay or eliminate transition, keeping the flow laminar.</p>
-          <figure class="pinset"><a href="assets/research/hypersonic.jpg?v=20261027" aria-label="Open the paper figure at full size"><img src="assets/research/hypersonic.jpg?v=20261027" alt="Schematic of hypersonic receptivity: free-stream disturbance waves cross the bow shock, enter the boundary layer of a blunt body, and grow as instability waves over a cooling strip" loading="lazy" width="800" height="600"></a><figcaption><b>From the paper.</b> Receptivity of a hypersonic boundary layer over a blunt body with a local cooling strip. Oz et al., <a href="https://doi.org/10.2514/1.A35404"><i>JSR</i> 2023</a>.</figcaption></figure>
-          <dl class="pmeta">
-            <dt>Team</dt><dd>Alumnus Furkan Oz (Ph.D. 2024); undergraduates Thomas Goebel, Jared Greif, Evan Evans, and Zackary Mitchell. <a href="https://github.com/frkanz/hypersonic_flow_over_cone">Code on GitHub</a>.</dd>
-            <dt>Papers</dt><dd><a href="https://doi.org/10.2514/1.A35404">Oz et al., <i>JSR</i> 2023</a>, <a href="https://doi.org/10.1038/s41598-024-66867-4">Oz &amp; Kara, <i>Sci. Rep.</i> 2024</a>, <a href="https://doi.org/10.2514/1.J050032">Kara et al., <i>AIAA J.</i> 2011</a>, <a href="https://hdl.handle.net/20.500.14446/350940">Oz, Ph.D. dissertation, OSU 2024</a></dd>
-          </dl>
-        </div>
-      </article>
-      <article class="proj" id="project-swj">
-        <figure class="pfig"><img src="assets/research/sketch-sweeping-jets.jpg?v=20261027" alt="Illustration: two wings beyond the stall angle of attack. The free stream approaches each leading edge. With actuators off, the flow separates from the leading edge into large eddies. With sweeping jet actuators on, fan-shaped jets keep the flow attached to the trailing edge. A fluidic oscillator shows the internal feedback channels, and an inset lift curve shows that the actuators delay stall to a higher angle of attack and raise the maximum lift coefficient" loading="lazy" width="1200" height="900"></figure>
-        <div class="pbody">
-          <p class="pline"><span>Khalifa University and KAIST</span><span>PI and Co-PI, 2016</span></p>
-          <h3>Flow-separation control with sweeping jet actuators</h3>
-          <p class="award">Sweeping Jet Actuator: An Innovative Approach for Separated Flow Control (Khalifa University Internal Research Fund); Design of Fluidic Oscillators for Active Flow Control (Khalifa University–KAIST Seed Project)</p>
-          <p>Sweeping jet actuators are fluidic oscillators with no moving parts: feedback channels make the exit jet sweep side to side. Without actuation, the flow over a wing separates; with the sweeping jets on, it stays attached even beyond the stall angle of attack. The lab studies how internal geometry and mass flow rate set the oscillation frequency and models the actuator with DMD-based and causal state-space reduced-order models.</p>
-          <figure class="pinset"><a href="assets/research/swj.jpg?v=20261027" aria-label="Open the paper figure at full size"><img src="assets/research/swj.jpg?v=20261027" alt="Sweeping jet actuator geometry: inlet, mixing chamber, upper and lower feedback channels, and four exit-nozzle variants" loading="lazy" width="800" height="600"></a><figcaption><b>From the paper.</b> Sweeping jet actuator geometry and the exit-nozzle variants studied. Alam &amp; Kara, <a href="https://doi.org/10.3390/fluids7020069"><i>Fluids</i> 2022</a>.</figcaption></figure>
-          <dl class="pmeta">
-            <dt>Team</dt><dd>Shafi Al-Salman Romeo (Ph.D.); alumni Bartosz Jurewicz Slupski (Ph.D.) and Mobashera Alam (M.Sc.); undergraduates Isaiah Richmond, Kaitlyn Matic, and Trevor Marshall.</dd>
-            <dt>Papers</dt><dd><a href="https://doi.org/10.3390/math14101694">Romeo &amp; Kara, <i>Mathematics</i> 2026</a>, <a href="https://doi.org/10.3390/aerospace13020194">Romeo et al., <i>Aerospace</i> 2026</a>, <a href="https://doi.org/10.3390/fluids7020069">Alam &amp; Kara, <i>Fluids</i> 2022</a>, <a href="https://doi.org/10.2514/1.J056715">Kara et al., <i>AIAA J.</i> 2018</a></dd>
-          </dl>
-        </div>
+    </div>
+
+    <h3 class="sub">Other projects</h3>
+    <ul class="others">
+      <li id="project-nsf">
+        <p class="pline"><span>NSF National Robotics Initiative</span><span>PI, 2020–2025</span></p>
+        <h4>Wind-aware navigation for drones in urban airspace</h4>
+        <p>LES of the urban atmospheric boundary layer, compressed into POD–LSTM and convolutional-autoencoder reduced-order models and coupled to drone and AAM flight dynamics (<a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1925147">award 1925147</a>).</p>
+        <p class="papers"><a href="https://doi.org/10.1063/5.0098835">Vuppala &amp; Kara, <i>AIP Adv.</i> 2022</a>, <a href="https://doi.org/10.1038/s41598-023-50719-8">Vuppala et al., <i>Sci. Rep.</i> 2024</a>, <a href="https://doi.org/10.3390/drones9050362">Krawczyk et al., <i>Drones</i> 9(5) 2025</a>, <a href="https://doi.org/10.3390/drones9110802">Krawczyk et al., <i>Drones</i> 9(11) 2025</a></p>
+      </li>
+      <li id="project-quantum">
+        <p class="pline"><span>IBM Quantum</span><span>PI, 2025</span></p>
+        <h4>Quantum computing for fluid dynamics</h4>
+        <p>Quantum PDE solvers for the viscous Burgers’ equation, including a Chebyshev-point formulation, and hybrid classical–quantum lattice Boltzmann methods for IBM quantum hardware ($70,000 in IBM Quantum credits). Outreach: <a href="#outreach">Qiskit Fall Fest</a>.</p>
+        <p class="papers"><a href="https://doi.org/10.1007/s11128-021-03391-8">Oz et al., <i>Quantum Inf. Process.</i> 2022</a>, <a href="https://doi.org/10.1038/s41598-023-34966-3">Oz, San &amp; Kara, <i>Sci. Rep.</i> 2023</a></p>
+      </li>
+      <li id="project-hypersonic">
+        <p class="pline"><span>NASA Oklahoma EPSCoR</span><span>PI, 2019, 2022–2023</span></p>
+        <h4>Hypersonic boundary-layer transition</h4>
+        <p>DNS of Mach 6 flow over blunt cones: receptivity to free-stream acoustic disturbances, and stabilization of first- and second-mode waves with a local cooling strip and acoustic metasurfaces (<a href="https://github.com/frkanz/hypersonic_flow_over_cone">code on GitHub</a>).</p>
+        <p class="papers"><a href="https://doi.org/10.2514/1.A35404">Oz et al., <i>JSR</i> 2023</a>, <a href="https://doi.org/10.1038/s41598-024-66867-4">Oz &amp; Kara, <i>Sci. Rep.</i> 2024</a>, <a href="https://doi.org/10.2514/1.J050032">Kara et al., <i>AIAA J.</i> 2011</a>, <a href="https://hdl.handle.net/20.500.14446/350940">Oz, Ph.D. dissertation, OSU 2024</a></p>
+      </li>
+      <li id="project-swj">
+        <p class="pline"><span>Khalifa University and KAIST</span><span>PI and Co-PI, 2016</span></p>
+        <h4>Flow-separation control with sweeping jet actuators</h4>
+        <p>Fluidic oscillators with no moving parts that keep the flow attached beyond the stall angle of attack; how internal geometry and mass flow rate set the oscillation frequency, with DMD-based and causal state-space reduced-order models.</p>
+        <p class="papers"><a href="https://doi.org/10.3390/math14101694">Romeo &amp; Kara, <i>Mathematics</i> 2026</a>, <a href="https://doi.org/10.3390/aerospace13020194">Romeo et al., <i>Aerospace</i> 2026</a>, <a href="https://doi.org/10.3390/fluids7020069">Alam &amp; Kara, <i>Fluids</i> 2022</a>, <a href="https://doi.org/10.2514/1.J056715">Kara et al., <i>AIAA J.</i> 2018</a></p>
+      </li>
+    </ul>
       </article>
     </div>
 
