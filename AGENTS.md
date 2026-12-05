@@ -70,6 +70,8 @@ Instructions for people and AI agents (Claude Code, Codex) editing this reposito
 - **Graduate → alumni:** delete the person's card and add an `<li>` under the matching Alumni column (Ph.D., M.Sc., or
   Undergraduate researchers; graduation year in `<span class="when">` after the name) with their current position, plus a
   `<span>Thesis: <a href="…">title</a></span>` line (Dissertation for Ph.D.) linking the thesis in the university repository.
+  Undergraduate alumni with a known position get their own `<li>` in `.ug`; everyone else goes in the "Also:" line
+  (`.ugmore`) below it.
 - **Research projects:** one `<article class="proj">` panel per *current* funded project in `.projects`, newest first, plus a link
   in the `.pindex` list above it. When a project's funding ends, replace its panel with a short `<li>` in the "Other projects"
   list (`.others`) below the panels: the same `id`, a `.pline`, an h4 title, one sentence, and a `.papers` line; drop the

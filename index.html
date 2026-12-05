@@ -292,6 +292,7 @@
   .alumni .label { margin: 0 0 6px; padding-bottom: 8px; border-bottom: 2px solid var(--ink); font: 600 1.1rem var(--serif); color: var(--ink); }
   .alumni .label + ul > li:first-child { border-top: 0; }
   .alumni .ug li { padding: 4px 0; border-top: 0; }
+  .alumni .ugmore { margin: 8px 0 0; font-size: .92rem; color: var(--muted); }
   .alumni .ug li:first-child { padding-top: 12px; }
   .ug li { break-inside: avoid; }
   @media (max-width: 860px) { .alumni { grid-template-columns: 1fr; gap: 28px; } }
@@ -306,6 +307,7 @@
   .event { display: flex; flex-direction: column; }
   .event img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: left center; background: var(--tunnel-bg); }
   .event .body { padding: 14px 0 0; display: flex; flex-direction: column; gap: 6px; }
+  .event h4 { font-size: 1.05rem; line-height: 1.35; margin: 0; }
   .event p { margin: 0; color: var(--ink); font-size: .98rem; }
   @media (max-width: 700px) { .events { grid-template-columns: 1fr; } }
 
@@ -352,6 +354,7 @@
     <nav aria-label="Sections">
       <ul id="menu">
         <li><a href="#glance">About</a></li>
+        <li><a href="#news">News</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#publications">Publications</a></li>
         <li><a href="#team">Team</a></li>
@@ -412,8 +415,7 @@
       <li><b data-n="funding_total">$3.5M+</b><span>external funding as PI or Co-PI</span></li>
       <li><b data-n="active_total">$1.26M</b><span>in active awards (<span data-n="active_sponsors">FAA, NASA, U.S. Navy</span>)</span></li>
       <li><b data-n="inkind_total">$1.01M</b><span>in-kind computing and software support (<span data-n="inkind_sources">NSF ACCESS, Volcano Platforms</span>)</span></li>
-      <li><b data-n="peer_reviewed">86</b><span>peer-reviewed articles, including <span data-n="journal">43</span> journal papers</span></li>
-      <li><b data-n="recent_total">21</b><span>peer-reviewed papers in <span data-n="recent_label">2025–2026</span> (<span data-n="recent_journal">15</span> journal, <span data-n="recent_conference">6</span> conference)</span></li>
+      <li><b data-n="peer_reviewed">86</b><span>peer-reviewed articles, including <span data-n="journal">43</span> journal papers; <span data-n="recent_total">21</span> in <span data-n="recent_label">2025–2026</span></span></li>
       <li><b data-n="grad_total">12</b><span>graduate students supervised: <span data-n="grad_done">8</span> graduated (<span data-n="phd_done">3</span>&nbsp;Ph.D., <span data-n="ms_done">5</span>&nbsp;M.S.), <span data-n="grad_now">4</span> in progress (<span data-n="phd_now">3</span>&nbsp;Ph.D., <span data-n="ms_now">1</span>&nbsp;M.S.)</span></li>
       <li><b data-n="ura_osu">29</b><span>undergraduate researchers since 2019</span></li>
     </ul>
@@ -445,18 +447,18 @@
       <div>
       <!-- Add new items at the top. Keep about 8. -->
       <ul class="news">
-        <li><time>Nov 2026</time><span>Shafi Al-Salman Romeo passed his Ph.D. qualifying examination on physics-informed reduced-order modeling for the dynamic stability of atmospheric entry vehicles. His research is supported by our <a href="#project-esi">NASA Early Stage Innovations project</a>.</span></li>
-        <li><time>Nov 2026</time><span>NASA extended our Early Stage Innovations project on blunt-body dynamic stability by one year, through January 2028.</span></li>
-        <li><time>Oct 2026</time><span>The lab received $1.01M in in-kind research support: a $400,000 in-kind contribution of Volcano ScaLES software licenses from Volcano Platforms for our <a href="#project-faa">FAA ASSURE A94 project</a>, and NSF ACCESS computing and storage allocations on Jetstream2 for our <a href="#project-esi">NASA ESI</a> and <a href="#project-airwise">Navy AIRWISE</a> projects (estimated value $613,714).</span></li>
+        <li><time>Nov 2026</time><span>Shafi Al-Salman Romeo passed his Ph.D. qualifying examination on physics-informed reduced-order modeling for the dynamic stability of atmospheric entry vehicles. His research is supported by the lab's <a href="#project-esi">NASA Early Stage Innovations project</a>.</span></li>
+        <li><time>Nov 2026</time><span>NASA extended the lab's Early Stage Innovations project on blunt-body dynamic stability by one year, through January 2028.</span></li>
+        <li><time>Oct 2026</time><span>The lab received $1.01M in in-kind research support: a $400,000 in-kind contribution of Volcano ScaLES software licenses from Volcano Platforms for its <a href="#project-faa">FAA ASSURE A94 project</a>, and NSF ACCESS computing and storage allocations on Jetstream2 for its <a href="#project-esi">NASA ESI</a> and <a href="#project-airwise">Navy AIRWISE</a> projects (estimated value $613,714).</span></li>
         <li><time>Oct 2026</time><span>New for MAE 3293: <a href="https://kursatkara.github.io/MAE3293_Fundamentals_of_Aerodynamics/">interactive lessons</a>, including shock waves, expansion fans, and nozzle flows.</span></li>
         <li><time>Oct 2026</time><span>The lab is <b>recruiting M.S. and Ph.D. students</b> in computational aerodynamics, LES, and scientific machine learning. See the <a href="#join">recruiting flyer</a>.</span></li>
         <li><time>Oct 2026</time><span>The updated <a href="https://kursatkara.github.io/MAE3293_Fundamentals_of_Aerodynamics/calculators/supersonic-airfoils.html#diamond">Supersonic Airfoil Calculator</a> for MAE 3293 is online: shock-expansion theory for a flat plate, a wedge, and a diamond airfoil, with step-by-step worked solutions.</span></li>
-        <li><time>Oct 2026</time><span>Ashraf Kassem passed his Ph.D. qualifying examination on physics-guided, data-driven modeling of the dynamic stability of atmospheric entry vehicles. His research is supported by our <a href="#project-esi">NASA Early Stage Innovations project</a>.</span></li>
+        <li><time>Oct 2026</time><span>Ashraf Kassem passed his Ph.D. qualifying examination on physics-guided, data-driven modeling of the dynamic stability of atmospheric entry vehicles. His research is supported by the lab's <a href="#project-esi">NASA Early Stage Innovations project</a>.</span></li>
         <li><time>Sep 2026</time><span>The AIAA Oklahoma Section won second place in the AIAA Section–Student Branch Partnership Award, with Kursat Kara as Technical Symposium advisor.</span></li>
         <li><time>Aug 2026</time><span>Kursat Kara was elected an <b>AIAA Associate Fellow</b> (Class of 2027); <a href="https://news.okstate.edu/articles/engineering-architecture-technology/2026/drs.-faruque,-kara-named-associate-fellows-by-american-institute-of-aeronautics-and-astronautics">OSU News story</a>.</span></li>
         <li><time>Apr 2026</time><span>Ashraf Kassem received the CEAT Dean's Overall Outstanding Graduate Student Award and the MAE Outstanding Graduate Student Award.</span></li>
-        <li><time>Feb 2026</time><span>The U.S. Navy (NAWCAD) funded <b>AIRWISE</b>, our project on AI for real-time wake inference in ship environments.</span></li>
-        <li><time>Jan 2026</time><span>NASA extended our Early Stage Innovations project on blunt-body dynamic stability through January 2027.</span></li>
+        <li><time>Feb 2026</time><span>The U.S. Navy (NAWCAD) funded <b>AIRWISE</b>, the lab's project on AI for real-time wake inference in ship environments.</span></li>
+        <li><time>Jan 2026</time><span>NASA extended the lab's Early Stage Innovations project on blunt-body dynamic stability through January 2027.</span></li>
         <li><time>2025–2026</time><span>The lab published 15 journal papers, including six in <i>Aerospace Science and Technology</i> on entry-capsule dynamics.</span></li>
         <li><time>Oct 2025</time><span>The lab ran <a href="https://kursatkara.github.io/qiskit-fall-fest-2025/">Qiskit Fall Fest 2025</a>, three weekly workshops on qubits, superposition, and entanglement.</span></li>
         <li><time>2025</time><span>Kursat Kara received the CEAT Excellent Faculty Award. The lab also received <a href="https://news.okstate.edu/articles/engineering-architecture-technology/2025/ceat_research_lab_awarded_70k_in_ibm_quantum_credits_to_advance_fluid_dynamics_research.html">$70,000 in IBM Quantum credits</a>.</span></li>
@@ -593,7 +595,7 @@
       <li><span class="who">PI</span><span>Classical Aerodynamics Meet with Modern Engineering Simulation Tools. ANSYS curriculum development.</span><span class="yrs">2024–2025</span></li>
       <li><span class="who">Co-PI</span><span>Next Generation Smart Heatsinks. OCAST AR20-020.</span><span class="yrs">2021–2022</span></li>
     </ul>
-    <p class="key">Computing and software support: NSF ACCESS allocations on Jetstream2 for the NASA ESI (PHY260139) and NAWCAD AIRWISE (PHY260216) projects, with an estimated value of $613,714; earlier allocations from NSF ACCESS (MTH220018), NASA High-End Computing, XSEDE, and IBM Quantum. In-kind contribution from Volcano Platforms: <a href="https://volcanoplatforms.com/">Volcano ScaLES</a> software licenses for the FAA ASSURE A94 project, valued at $400,000. Member institution, University Consortium for Applied Hypersonics (UCAH), since 2024.</p>
+    <p class="key">Computing and software support: NSF ACCESS allocations on Jetstream2 for the NASA ESI and NAWCAD AIRWISE projects, with an estimated value of $613,714; earlier allocations from NSF ACCESS, NASA High-End Computing, XSEDE, and IBM Quantum. In-kind contribution from Volcano Platforms: <a href="https://volcanoplatforms.com/">Volcano ScaLES</a> software licenses for the FAA ASSURE A94 project, valued at $400,000. Member institution, University Consortium for Applied Hypersonics (UCAH), since 2024.</p>
   </div>
 </section>
 
@@ -702,29 +704,8 @@
         <ul class="ug">
           <li>Peyton Pierson<span>Build Engineer, SpaceX (Starship)</span></li>
           <li>Tyler Landua<span>Boeing</span></li>
-          <li>Thomas Goebel</li>
-          <li>Tuyen Nguyen</li>
-          <li>Joshua Exline</li>
-          <li>Yao Nayo (ROTC)</li>
-          <li>Zackary Mitchell</li>
-          <li>Brad Harris</li>
-          <li>Chris Dyke</li>
-          <li>Connor Kramer</li>
-          <li>Evan Evans</li>
-          <li>Gavin Smith</li>
-          <li>Gavin Sockey</li>
-          <li>Ilya Dzialendzik</li>
-          <li>Isaiah Richmond</li>
-          <li>Jared Greif</li>
-          <li>Kaitlyn Matic</li>
-          <li>Matthew Shell</li>
-          <li>Michael Cuthbertson</li>
-          <li>Romain Bailey (ROTC)</li>
-          <li>Serge Amangoua</li>
-          <li>Trevor Marshall</li>
-          <li>Tyler Cholerton</li>
-          <li>Zack Osborne</li>
         </ul>
+        <p class="ugmore">Also: Thomas Goebel, Tuyen Nguyen, Joshua Exline, Yao Nayo (ROTC), Zackary Mitchell, Brad Harris, Chris Dyke, Connor Kramer, Evan Evans, Gavin Smith, Gavin Sockey, Ilya Dzialendzik, Isaiah Richmond, Jared Greif, Kaitlyn Matic, Matthew Shell, Michael Cuthbertson, Romain Bailey (ROTC), Serge Amangoua, Trevor Marshall, Tyler Cholerton, Zack Osborne.</p>
       </div>
     </div>
   </div>
@@ -750,17 +731,7 @@
 <!-- ============================== OUTREACH ============================== -->
 <section id="outreach" aria-labelledby="out-h">
   <div class="wrap">
-    <h2 id="out-h">Outreach, honors, and service</h2>
-    <div class="events">
-      <article class="event">
-        <img src="assets/outreach/qiskit-fall-fest-2025.jpg" alt="Qiskit Fall Fest 2025 banner, KARA Lab, Oklahoma State University" loading="lazy" width="1000" height="562">
-        <div class="body"><span class="label">Oct – Nov 2025</span><h3><a href="https://kursatkara.github.io/qiskit-fall-fest-2025/">Qiskit Fall Fest 2025</a></h3><p>Three weekly workshops on qubits, superposition, and entanglement, taught by Kursat Kara with Ashraf Kassem and Shafi Al-Salman Romeo.</p></div>
-      </article>
-      <article class="event">
-        <img src="assets/outreach/qiskit-fall-fest-2024.jpg" alt="Qiskit Fall Fest 2024 banner, KARA Lab, Oklahoma State University, November 9, 2024" loading="lazy" width="1000" height="500">
-        <div class="body"><span class="label">Nov 9, 2024</span><h3>Qiskit Fall Fest at OSU</h3><p>Kursat Kara chaired the organizing committee and gave the main talk, "Quantum Computing for Fluid Dynamics."</p></div>
-      </article>
-    </div>
+    <h2 id="out-h">Honors, service, and outreach</h2>
     <h3 class="sub">Honors and awards</h3>
     <ul class="news">
       <li><time>2026</time><span>Associate Fellow, American Institute of Aeronautics and Astronautics (Class of 2027)</span></li>
@@ -780,6 +751,17 @@
       <li><time>2012–2021</time><span>Member, AIAA Applied Aerodynamics Technical Committee</span></li>
       <li><time></time><span>Member, American Physical Society</span></li>
     </ul>
+    <h3 class="sub">Outreach</h3>
+    <div class="events">
+      <article class="event">
+        <img src="assets/outreach/qiskit-fall-fest-2025.jpg" alt="Qiskit Fall Fest 2025 banner, KARA Lab, Oklahoma State University" loading="lazy" width="1000" height="562">
+        <div class="body"><span class="label">Oct – Nov 2025</span><h4><a href="https://kursatkara.github.io/qiskit-fall-fest-2025/">Qiskit Fall Fest 2025</a></h4><p>Three weekly workshops on qubits, superposition, and entanglement, taught by Kursat Kara with Ashraf Kassem and Shafi Al-Salman Romeo.</p></div>
+      </article>
+      <article class="event">
+        <img src="assets/outreach/qiskit-fall-fest-2024.jpg" alt="Qiskit Fall Fest 2024 banner, KARA Lab, Oklahoma State University, November 9, 2024" loading="lazy" width="1000" height="500">
+        <div class="body"><span class="label">Nov 9, 2024</span><h4>Qiskit Fall Fest at OSU</h4><p>Kursat Kara chaired the organizing committee and gave the main talk, "Quantum Computing for Fluid Dynamics."</p></div>
+      </article>
+    </div>
   </div>
 </section>
 
