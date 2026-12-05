@@ -68,8 +68,10 @@ Instructions for people and AI agents (Claude Code, Codex) editing this reposito
 - **Graduate → alumni:** delete the person's card and add an `<li>` under the matching Alumni column (Ph.D., M.Sc., or
   Undergraduate researchers; graduation year in `<span class="when">` after the name) with their current position, plus a
   `<span>Thesis: <a href="…">title</a></span>` line (Dissertation for Ph.D.) linking the thesis in the university repository.
-- **Research projects:** one `<article class="proj">` panel per funded project in `.projects`, newest first, plus a link
-  in the `.pindex` list above it. Each panel: a `.pline` with the sponsor on the left and "PI, years" on the right, a plain-language title (h3), the official
+- **Research projects:** one `<article class="proj">` panel per *current* funded project in `.projects`, newest first, plus a link
+  in the `.pindex` list above it. When a project's funding ends, replace its panel with a short `<li>` in the "Other projects"
+  list (`.others`) below the panels: the same `id`, a `.pline`, an h4 title, one sentence, and a `.papers` line; drop the
+  image, inset, and team. Each panel: a `.pline` with the sponsor on the left and "PI, years" on the right, a plain-language title (h3), the official
   award title and number (`.award`), a 2–3 sentence summary, an optional "From the paper" inset (`.pinset`), then Setup
   (if useful), Team, and Papers ("Related papers" for earlier work, "Status" before the first paper). The main image is an illustration, `assets/research/sketch-<name>.jpg` (1200×900), made
   with the three.js scenes in `tools/scenes/` (see its README); describe the scene fully in the `alt` text.
