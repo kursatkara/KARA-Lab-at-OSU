@@ -20,8 +20,10 @@ Instructions for people and AI agents (Claude Code, Codex) editing this reposito
 - The public CV PDF is the 2-page short CV from that repo (`build/<date>_Kursat_Kara_Short_CV.pdf`), copied to
   `assets/Kursat_Kara_CV.pdf`. Never publish the full CV: it lists pending and unfunded proposals.
 - Do not publish private CV details (citizenship, proposal outcomes, requested amounts, committee-only advising).
-- The "Research record" list (`.record`, under the bio in `#glance`) has an HTML comment with the date the counts were
-  taken (not shown on the page). Update that date whenever a number changes.
+- Figures on the page (the Research record and the Publications lede) are tagged `data-n="<key>"` and come from the CV
+  repository: its build writes `generated/site_numbers.json`. With both repositories cloned side by side, run
+  `python3 tools/sync-numbers.py` to copy them in (or `--check` to report drift without changing anything). Do not edit
+  tagged numbers by hand. The script also updates the as-of month in the comment under the Research record.
 - Update "Last updated" in the footer whenever content changes.
 
 ## Style
